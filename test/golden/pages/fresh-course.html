@@ -1,0 +1,545 @@
+
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="htmx-config" content="{&quot;includeIndicatorCSS&quot;:false}">
+<title>German - Palaver
+</title>
+<link rel="stylesheet" href="/static/palaver.css">
+<script src="/static/htmx.min.js">
+</script>
+<script src="/static/palaver.js">
+</script>
+<script src="/static/hanzi-writer.js">
+</script>
+<script src="/static/palaver-script.js">
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content
+</a>
+<aside class="app-sidebar">
+<nav class="site-nav" aria-label="Primary">
+<a href="/" class="site-nav__link">Home
+</a>
+</nav>
+</aside>
+<div class="app-content">
+<main id="main-content" class="page-main" lang="en">
+<section class="course-view">
+<header class="course-heading">
+<h1>German
+</h1>
+</header>
+<nav class="course-nav" aria-label="Primary">
+<a href="/courses/a1-de" aria-current="page">Learn
+</a>
+<a href="/courses/a1-de/vocabulary">Vocabulary
+</a>
+<a href="/courses/a1-de/practice">Practice
+</a>
+<a href="/courses/a1-de/reference" class="course-nav__reference">Reference
+</a>
+</nav>
+<section class="course-next" id="course-next" aria-label="Learn">
+<p class="course-next__label">Next lesson
+</p>
+<h2 lang="en">First words
+</h2>
+<p class="course-next__goal" lang="en">Greet, thank and apologize.
+</p>
+<form method="post" action="/courses/a1-de/lessons/first-contact/start">
+<input type="hidden" name="csrf" value="example-csrf">
+<button type="submit" class="button" aria-label="Start lesson: First words" data-course-primary="">Start lesson
+</button>
+</form>
+</section>
+<div class="course-alternatives">
+<a href="/courses/a1-de/vocabulary" data-vocabulary-link="">
+<strong>Vocabulary
+</strong>
+</a>
+<a href="/courses/a1-de/practice" data-practice-link="">
+<strong>Practice
+</strong>
+</a>
+</div>
+<section class="course-outline" aria-label="Your course">
+<h2>Your course
+</h2>
+<div class="progress-meter">
+<progress max="25" value="0" aria-label="Course progress">
+</progress>
+<span class="progress-meter__value">0 / 25
+</span>
+</div>
+<details class="course-unit" data-course-unit="first-contact" open="">
+<summary>
+<h3>First words
+</h3>
+<span class="course-unit__count">0 of 2 complete
+</span>
+</summary>
+<div class="unit-check">
+<p class="muted">Skip this unit by answering its 8 questions correctly without help.
+</p>
+<form method="post" action="/courses/a1-de/checks/first-contact/start">
+<input type="hidden" name="csrf" value="example-csrf">
+<button type="submit" class="button button-secondary">Check this unit
+</button>
+</form>
+</div>
+<ol class="lesson-list">
+<li class="lesson-row" data-lesson="first-contact">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">First words
+</span>
+<span class="lesson-row__state">Next lesson
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__action" href="#course-next">Start lesson
+</a>
+<a class="lesson-row__reference" href="/courses/a1-de/reference/first-contact#reference-first-contact">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="everyday-replies">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Yes and no
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/everyday-replies#reference-everyday-replies">Reference
+</a>
+</div>
+</li>
+</ol>
+</details>
+<details class="course-unit" data-course-unit="conversation">
+<summary>
+<h3>In conversation
+</h3>
+<span class="course-unit__count">0 of 2 complete
+</span>
+</summary>
+<ol class="lesson-list">
+<li class="lesson-row" data-lesson="name-exchange">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Names
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/name-exchange#reference-name-exchange">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="conversation-repair">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Please say it again
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/conversation-repair#reference-conversation-repair">Reference
+</a>
+</div>
+</li>
+</ol>
+</details>
+<details class="course-unit" data-course-unit="about-you">
+<summary>
+<h3>About you
+</h3>
+<span class="course-unit__count">0 of 5 complete
+</span>
+</summary>
+<ol class="lesson-list">
+<li class="lesson-row" data-lesson="origin">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Where are you from?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/origin#reference-origin">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="residence">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Where do you live?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/residence#reference-residence">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="spoken-languages">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Languages you speak
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/spoken-languages#reference-spoken-languages">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="work-and-studies">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Work and studies
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/work-and-studies#reference-work-and-studies">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="interests">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Interests
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/interests#reference-interests">Reference
+</a>
+</div>
+</li>
+</ol>
+</details>
+<details class="course-unit" data-course-unit="cafe">
+<summary>
+<h3>At a café
+</h3>
+<span class="course-unit__count">0 of 4 complete
+</span>
+</summary>
+<ol class="lesson-list">
+<li class="lesson-row" data-lesson="cafe-orders">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Order a drink
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/cafe-orders#reference-cafe-orders">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="cafe-availability">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">What’s available?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/cafe-availability#reference-cafe-availability">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="cafe-preferences">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Likes and dislikes
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/cafe-preferences#reference-cafe-preferences">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="cafe-bill">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Ask for the bill
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/cafe-bill#reference-cafe-bill">Reference
+</a>
+</div>
+</li>
+</ol>
+</details>
+<details class="course-unit" data-course-unit="places">
+<summary>
+<h3>Getting around
+</h3>
+<span class="course-unit__count">0 of 3 complete
+</span>
+</summary>
+<ol class="lesson-list">
+<li class="lesson-row" data-lesson="locations">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Where is it?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/locations#reference-locations">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="destinations">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Where you want to go
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/destinations#reference-destinations">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="transport">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">How will you travel?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/transport#reference-transport">Reference
+</a>
+</div>
+</li>
+</ol>
+</details>
+<details class="course-unit" data-course-unit="shopping">
+<summary>
+<h3>Shopping
+</h3>
+<span class="course-unit__count">0 of 3 complete
+</span>
+</summary>
+<ol class="lesson-list">
+<li class="lesson-row" data-lesson="quantities">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">How many?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/quantities#reference-quantities">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="prices">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">How much?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/prices#reference-prices">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="identification">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">This and that
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/identification#reference-identification">Reference
+</a>
+</div>
+</li>
+</ol>
+</details>
+<details class="course-unit" data-course-unit="time">
+<summary>
+<h3>Time and plans
+</h3>
+<span class="course-unit__count">0 of 4 complete
+</span>
+</summary>
+<ol class="lesson-list">
+<li class="lesson-row" data-lesson="clock">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">What time is it?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/clock#reference-clock">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="meeting-day">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Which day are we meeting?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/meeting-day#reference-meeting-day">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="meeting-time">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">What time are we meeting?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/meeting-time#reference-meeting-time">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="meeting-place">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Where are we meeting?
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/meeting-place#reference-meeting-place">Reference
+</a>
+</div>
+</li>
+</ol>
+</details>
+<details class="course-unit" data-course-unit="practical">
+<summary>
+<h3>Practical requests
+</h3>
+<span class="course-unit__count">0 of 2 complete
+</span>
+</summary>
+<ol class="lesson-list">
+<li class="lesson-row" data-lesson="hotel-room">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">A hotel room
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/hotel-room#reference-hotel-room">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="everyday-help">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Asking for help
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<a class="lesson-row__reference" href="/courses/a1-de/reference/everyday-help#reference-everyday-help">Reference
+</a>
+</div>
+</li>
+</ol>
+</details>
+</section>
+<details class="course-extras">
+<summary>
+<h2>Extra lessons
+</h2>
+</summary>
+<details class="course-unit" data-course-unit="familiar-things">
+<summary>
+<h3>Familiar things
+</h3>
+<span class="course-unit__count">0 of 2 complete
+</span>
+</summary>
+<ol class="lesson-list">
+<li class="lesson-row" data-lesson="things-one">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Animals and articles
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<form method="post" action="/courses/a1-de/lessons/things-one/start">
+<input type="hidden" name="csrf" value="example-csrf">
+<button type="submit" class="lesson-row__action" aria-label="Start lesson: Animals and articles">Start lesson
+</button>
+</form>
+<a class="lesson-row__reference" href="/courses/a1-de/reference/things-one#reference-things-one">Reference
+</a>
+</div>
+</li>
+<li class="lesson-row" data-lesson="things-two">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Things around us
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<p class="muted">Complete first: Animals and articles
+</p>
+<a class="lesson-row__reference" href="/courses/a1-de/reference/things-two#reference-things-two">Reference
+</a>
+</div>
+</li>
+</ol>
+</details>
+<details class="course-unit" data-course-unit="descriptions">
+<summary>
+<h3>Simple descriptions
+</h3>
+<span class="course-unit__count">0 of 1 complete
+</span>
+</summary>
+<ol class="lesson-list">
+<li class="lesson-row" data-lesson="simple-descriptions">
+<div class="lesson-row__heading">
+<span class="lesson-row__title" lang="en">Simple descriptions
+</span>
+<span class="lesson-row__state">Upcoming
+</span>
+</div>
+<div class="lesson-row__actions">
+<p class="muted">Complete first: Animals and articles
+</p>
+<a class="lesson-row__reference" href="/courses/a1-de/reference/simple-descriptions#reference-simple-descriptions">Reference
+</a>
+</div>
+</li>
+</ol>
+</details>
+</details>
+</section>
+</main>
+</div>
+</body>
+</html>

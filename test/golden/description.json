@@ -1,0 +1,301 @@
+{
+  "concrete": "PalaverLexiconSwe",
+  "course": "a1-sv",
+  "interactionSemanticsRevision": 1,
+  "lesson": "simple-descriptions",
+  "model": "huset är rött",
+  "recipe": {
+    "contexts": [
+      "PredA_Utt car_N red_A",
+      "PredA_Utt house_N red_A"
+    ],
+    "stages": [
+      {
+        "after": [],
+        "assistance": {
+          "directModels": [
+            "subject",
+            "adjective"
+          ],
+          "hints": [
+            {
+              "one": [
+                {
+                  "prose": "Use the definite form for this particular object."
+                }
+              ],
+              "rule": "subject",
+              "two": [
+                "dictionary-cue"
+              ]
+            },
+            {
+              "one": [
+                {
+                  "prose": "After är, match the adjective to the noun’s en/ett group. See the examples."
+                }
+              ],
+              "rule": "adjective",
+              "two": [
+                "dictionary-cue",
+                "other-context-examples"
+              ]
+            }
+          ],
+          "learnerAnswers": true,
+          "modelExplanations": [
+            {
+              "materials": [
+                {
+                  "prose": "Use the definite form for this particular object."
+                },
+                {
+                  "target-slot": "subject"
+                }
+              ],
+              "rule": "subject"
+            },
+            {
+              "materials": [
+                {
+                  "prose": "After är, match the adjective to the noun’s en/ett group. See the examples."
+                },
+                {
+                  "target-slot": "adjective"
+                }
+              ],
+              "rule": "adjective"
+            },
+            {
+              "materials": [
+                "target-sentence"
+              ],
+              "rule": "sentence"
+            }
+          ],
+          "modelPreference": [
+            "subject",
+            "adjective",
+            "sentence"
+          ]
+        },
+        "before": [],
+        "id": "solve",
+        "kind": "complete-predication",
+        "labels": [],
+        "strategy": {
+          "or": [
+            {
+              "step": "sentence"
+            },
+            {
+              "or": [
+                {
+                  "then": [
+                    {
+                      "step": "subject"
+                    },
+                    {
+                      "or": [
+                        {
+                          "step": "sentence"
+                        },
+                        {
+                          "step": "adjective"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "then": [
+                    {
+                      "step": "adjective"
+                    },
+                    {
+                      "or": [
+                        {
+                          "step": "sentence"
+                        },
+                        {
+                          "step": "subject"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "records": [
+    {
+      "record": {
+        "at": "2025-01-05T00:00:00.000Z",
+        "event": {
+          "answer": "huset",
+          "slot": "subject",
+          "tag": "slot-submitted"
+        },
+        "learnerLanguage": "en",
+        "stage": "solve"
+      },
+      "sequence": 0
+    },
+    {
+      "record": {
+        "at": "2025-01-05T00:01:00.000Z",
+        "event": {
+          "level": 1,
+          "rule": "adjective",
+          "tag": "hint-revealed"
+        },
+        "learnerLanguage": "en",
+        "stage": "solve"
+      },
+      "sequence": 1
+    },
+    {
+      "record": {
+        "at": "2025-01-05T00:02:00.000Z",
+        "event": {
+          "tag": "remaining-demonstrated"
+        },
+        "learnerLanguage": "en",
+        "stage": "solve"
+      },
+      "sequence": 2
+    }
+  ],
+  "scaffolds": [
+    {
+      "materials": [
+        {
+          "expression": "PredA_Utt house_N red_A",
+          "kind": "meaning",
+          "text": "the house is red"
+        },
+        {
+          "expression": null,
+          "kind": "frame",
+          "text": "_____ är _____"
+        }
+      ],
+      "stage": "solve"
+    }
+  ],
+  "target": "PredA_Utt house_N red_A",
+  "trace": [
+    {
+      "applications": [
+        {
+          "actor": "learner",
+          "labelPaths": [
+            []
+          ],
+          "rule": "subject"
+        }
+      ],
+      "outcome": "accepted-slot",
+      "sequence": 0,
+      "supportPreviouslyMadeAvailable": [
+        {
+          "expression": "PredA_Utt house_N red_A",
+          "kind": "meaning",
+          "text": "the house is red"
+        },
+        {
+          "expression": null,
+          "kind": "frame",
+          "text": "_____ är _____"
+        }
+      ],
+      "workspace": {
+        "confirmedSlots": [
+          "subject"
+        ]
+      }
+    },
+    {
+      "applications": [],
+      "outcome": "hint-made-available",
+      "sequence": 1,
+      "supportPreviouslyMadeAvailable": [
+        {
+          "expression": "PredA_Utt house_N red_A",
+          "kind": "meaning",
+          "text": "the house is red"
+        },
+        {
+          "expression": null,
+          "kind": "frame",
+          "text": "_____ är _____"
+        },
+        {
+          "expression": "PredA_Utt house_N red_A",
+          "kind": "subject",
+          "text": "huset"
+        },
+        {
+          "expression": null,
+          "kind": "feedback",
+          "text": "That form fits."
+        }
+      ],
+      "workspace": {
+        "confirmedSlots": [
+          "subject"
+        ]
+      }
+    },
+    {
+      "applications": [
+        {
+          "actor": "tutor",
+          "labelPaths": [
+            []
+          ],
+          "rule": "adjective"
+        }
+      ],
+      "outcome": "remaining-solution-demonstrated",
+      "sequence": 2,
+      "supportPreviouslyMadeAvailable": [
+        {
+          "expression": "PredA_Utt house_N red_A",
+          "kind": "meaning",
+          "text": "the house is red"
+        },
+        {
+          "expression": null,
+          "kind": "frame",
+          "text": "_____ är _____"
+        },
+        {
+          "expression": "PredA_Utt house_N red_A",
+          "kind": "subject",
+          "text": "huset"
+        },
+        {
+          "expression": null,
+          "kind": "feedback",
+          "text": "That form fits."
+        },
+        {
+          "expression": null,
+          "kind": "prose",
+          "text": "After är, match the adjective to the noun’s en/ett group. See the examples."
+        }
+      ],
+      "workspace": {
+        "confirmedSlots": [
+          "subject",
+          "adjective"
+        ]
+      }
+    }
+  ]
+}

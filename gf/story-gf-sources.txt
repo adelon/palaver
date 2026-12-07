@@ -1,0 +1,9 @@
+gf/Shared/PalaverCourseEng.gf
+gf/Shared/PalaverCourseGer.gf
+gf/Shared/PalaverCourseSwe.gf
+gf/Shared/PalaverCourseFin.gf
+gf/Shared/PalaverCourseCze.gf
+gf/Shared/PalaverCourseCmnHans.gf
+gf/Shared/PalaverCourseFre.gf
+gf/Interlinear/PalaverCourseEngInterlinear.gf
+gf/Interlinear/PalaverCourseFinInterlinear.gf

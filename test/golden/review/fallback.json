@@ -1,0 +1,12 @@
+{
+  "evidence": {
+    "answer": "my draft",
+    "kind": "fallback-self-assessed",
+    "rating": "good",
+    "version": 1
+  },
+  "request": {
+    "kind": "rating",
+    "rating": "good"
+  }
+}

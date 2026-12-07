@@ -1,0 +1,75 @@
+
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="htmx-config" content="{&quot;includeIndicatorCSS&quot;:false}">
+<title>First words - Palaver
+</title>
+<link rel="stylesheet" href="/static/palaver.css">
+<script src="/static/htmx.min.js">
+</script>
+<script src="/static/palaver.js">
+</script>
+<script src="/static/hanzi-writer.js">
+</script>
+<script src="/static/palaver-script.js">
+</script>
+</head>
+<body class="exercise-page">
+<a class="skip-link" href="#main-content">Skip to content
+</a>
+<div class="exercise-shell">
+<header class="exercise-header">
+<a class="exercise-exit" href="/courses/a1-de">Exit
+</a>
+<p class="exercise-title">First words
+</p>
+</header>
+<main id="main-content" class="exercise-page-main">
+<div id="exercise" class="exercise">
+<p class="lesson-progress">Step 1 of 1
+</p>
+<div lang="en">
+<h1>Translate
+</h1>
+<p id="production-prompt" class="production-source" lang="en">Goodbye
+</p>
+<div class="production-form">
+<form method="post" action="/attempts/example-attempt/submit" hx-post="/attempts/example-attempt/submit" hx-target="#exercise" hx-swap="outerHTML settle:0" hx-sync="#exercise:drop">
+<input type="hidden" name="csrf" value="example-csrf">
+<label class="production-label" for="production-answer">German
+</label>
+<div class="production-input-row">
+<input id="production-answer" class="production-input" name="answer" type="text" maxlength="1024" pattern="[\s\S]{0,512}" title="Use at most 512 characters." autocomplete="off" lang="de" value="&lt;draft&gt;" aria-describedby="production-prompt exercise-feedback" autofocus="">
+<button type="submit" class="button">Check
+</button>
+</div>
+</form>
+</div>
+<p id="exercise-feedback" class="feedback feedback--neutral" role="status" aria-live="polite">Couldn’t check this wording. Rephrase or select “Show answer”.
+</p>
+<form method="post" action="/attempts/example-attempt/reveal" hx-post="/attempts/example-attempt/reveal" hx-target="#exercise" hx-swap="outerHTML settle:0" hx-sync="#exercise:drop">
+<input type="hidden" name="csrf" value="example-csrf">
+<button type="submit" class="exercise-secondary">Show answer
+</button>
+</form>
+<details class="production-history">
+<summary>Previous answers
+</summary>
+<ol class="production-history__list">
+<li class="production-history__item">
+<span class="production-history__answer" lang="de">&lt;draft&gt;
+</span>
+<span class="production-history__state">Try again
+</span>
+</li>
+</ol>
+</details>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

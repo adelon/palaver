@@ -1,0 +1,9 @@
+{
+  "evidence": {
+    "kind": "assisted",
+    "version": 1
+  },
+  "request": {
+    "kind": "assisted"
+  }
+}

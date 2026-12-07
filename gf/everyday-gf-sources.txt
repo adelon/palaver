@@ -1,0 +1,8 @@
+gf/Learning/PalaverEverydayEng.gf
+gf/Learning/PalaverEverydayCze.gf
+gf/Learning/PalaverEverydayCmnHans.gf
+gf/Learning/PalaverEverydayCmnPinyin.gf
+gf/Learning/PalaverEverydaySwe.gf
+gf/Learning/PalaverEverydayGer.gf
+gf/Learning/PalaverEverydayFre.gf
+gf/Learning/PalaverEverydayFin.gf

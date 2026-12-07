@@ -1,0 +1,12 @@
+{
+  "evidence": {
+    "answer": "das",
+    "classification": "conflicting",
+    "kind": "automatic",
+    "version": 1
+  },
+  "request": {
+    "answer": "das",
+    "kind": "answer"
+  }
+}

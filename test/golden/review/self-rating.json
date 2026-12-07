@@ -1,0 +1,11 @@
+{
+  "evidence": {
+    "kind": "self-assessed",
+    "rating": "good",
+    "version": 1
+  },
+  "request": {
+    "kind": "rating",
+    "rating": "good"
+  }
+}

@@ -1,0 +1,8 @@
+gf/Learning/PalaverResponseEng.gf
+gf/Learning/PalaverResponseGer.gf
+gf/Learning/PalaverResponseSwe.gf
+gf/Learning/PalaverResponseCmnHans.gf
+gf/Learning/PalaverResponseCmnPinyin.gf
+gf/Learning/PalaverResponseFre.gf
+gf/Learning/PalaverResponseFin.gf
+gf/Learning/PalaverResponseCze.gf

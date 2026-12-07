@@ -1,0 +1,68 @@
+
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="htmx-config" content="{&quot;includeIndicatorCSS&quot;:false}">
+<title>Practice - Palaver
+</title>
+<link rel="stylesheet" href="/static/palaver.css">
+<script src="/static/htmx.min.js">
+</script>
+<script src="/static/palaver.js">
+</script>
+<script src="/static/hanzi-writer.js">
+</script>
+<script src="/static/palaver-script.js">
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content
+</a>
+<aside class="app-sidebar">
+<nav class="site-nav" aria-label="Primary">
+<a href="/" class="site-nav__link">Home
+</a>
+</nav>
+</aside>
+<div class="app-content">
+<main id="main-content" class="page-main" lang="en">
+<section class="practice-view" lang="en">
+<header class="course-heading">
+<h1>German
+</h1>
+</header>
+<nav class="course-nav" aria-label="Primary">
+<a href="/courses/a1-de">Learn
+</a>
+<a href="/courses/a1-de/vocabulary">Vocabulary
+</a>
+<a href="/courses/a1-de/practice" aria-current="page">Practice
+</a>
+<a href="/courses/a1-de/reference" class="course-nav__reference">Reference
+</a>
+</nav>
+<section class="course-next" data-practice-next="">
+<h2>Mixed practice
+</h2>
+<p>Practise what you’ve learned.
+</p>
+<p class="muted">Scheduled reviews due: 1
+</p>
+<form method="post" action="/courses/a1-de/practice/start">
+<input type="hidden" name="csrf" value="example-csrf">
+<button type="submit" class="button">Start practice
+</button>
+</form>
+<form method="post" action="/courses/a1-de/review">
+<input type="hidden" name="csrf" value="example-csrf">
+<button type="submit" class="button button-secondary">Review only
+</button>
+</form>
+</section>
+</section>
+</main>
+</div>
+</body>
+</html>

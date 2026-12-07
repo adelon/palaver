@@ -1,0 +1,264 @@
+course	["法语","学习日常生活中的常用表达。"]
+unit/first-contact	["常用表达","问候、感谢和道歉。"]
+lesson/first-contact	["常用表达",[]]
+step/first-contact/introduce:lexical:Greeting_Phrase	{"introduce":"lexical:Greeting_Phrase"}
+step/first-contact/introduce:lexical:Leaving_Phrase	{"introduce":"lexical:Leaving_Phrase"}
+step/first-contact/introduce:lexical:Gratitude_Phrase	{"introduce":"lexical:Gratitude_Phrase"}
+step/first-contact/introduce:lexical:ThanksResponse_Phrase	{"introduce":"lexical:ThanksResponse_Phrase"}
+step/first-contact/introduce:lexical:PoliteAttention_Phrase	{"introduce":"lexical:PoliteAttention_Phrase"}
+step/first-contact/introduce:lexical:Apology_Phrase	{"introduce":"lexical:Apology_Phrase"}
+step/first-contact/match-greetings	{"order":["Gratitude_Phrase","Leaving_Phrase","Greeting_Phrase"],"pairs":[["Greeting_Phrase","你好","Bonjour"],["Gratitude_Phrase","谢谢","Merci"],["Leaving_Phrase","再见","Au revoir"]]}
+step/first-contact/say-hello	{"answers":["Bonjour"],"prompt":"你好"}
+step/first-contact/say-goodbye	{"answers":["Au revoir"],"prompt":"再见"}
+lesson/everyday-replies	["肯定和否定回答",[]]
+step/everyday-replies/affirmative-reply	{"choices":[],"context":["你有书吗？"],"explanation":"有","feedback":{"achieved":"正确。","conflicting":"这个回答表达了相反的意思。"},"help":null,"instruction":"肯定地回答。","model":"oui","prompt":"Tu as un livre ?"}
+step/everyday-replies/negative-reply	{"choices":[],"context":["你有书吗？"],"explanation":"没有","feedback":{"achieved":"正确。","conflicting":"这个回答表达了相反的意思。"},"help":null,"instruction":"否定地回答。","model":"non","prompt":"Tu as un livre ?"}
+unit/conversation	["交谈","互相介绍名字，并请对方说得更清楚。"]
+lesson/name-exchange	["名字",[]]
+step/name-exchange/ask-name-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方的名字。"},"help":null,"instruction":"询问对方的名字","model":"Comment vous appelez-vous ?","prompt":"你叫什么？"}
+step/name-exchange/ask-name-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方的名字。"},"help":null,"instruction":"询问对方的名字","model":"Comment vous appelez-vous ?","prompt":"你叫什么？"}
+step/name-exchange/give-name-lina-study	{"choices":[],"context":["Comment vous appelez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"名字是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中的名字。"},"help":null,"instruction":"用完整的句子说出这个名字","model":"je m'appelle Lina","prompt":"我叫莉娜"}
+step/name-exchange/give-name-lina-typed-recall	{"choices":[],"context":["Comment vous appelez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"名字是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中的名字。"},"help":null,"instruction":"用完整的句子说出这个名字","model":"je m'appelle Lina","prompt":"我叫莉娜"}
+step/name-exchange/give-name-omar-study	{"choices":[],"context":["Comment vous appelez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"名字是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中的名字。"},"help":null,"instruction":"用完整的句子说出这个名字","model":"je m'appelle Omar","prompt":"我叫奥马尔"}
+step/name-exchange/give-name-omar-typed-recall	{"choices":[],"context":["Comment vous appelez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"名字是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中的名字。"},"help":null,"instruction":"用完整的句子说出这个名字","model":"je m'appelle Omar","prompt":"我叫奥马尔"}
+lesson/conversation-repair	["请再说一遍",[]]
+step/conversation-repair/repeat-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"重复和放慢语速是不同的请求。"},"help":null,"instruction":"请对方再说一遍","model":"répétez cela s'il vous plaît","prompt":"请再说一遍"}
+step/conversation-repair/repeat-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"重复和放慢语速是不同的请求。"},"help":null,"instruction":"请对方再说一遍","model":"répétez cela s'il vous plaît","prompt":"请再说一遍"}
+step/conversation-repair/slower-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"重复和放慢语速是不同的请求。"},"help":null,"instruction":"请对方说慢一点","model":"parlez plus lentement s'il vous plaît","prompt":"请说得慢一点"}
+step/conversation-repair/slower-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"重复和放慢语速是不同的请求。"},"help":null,"instruction":"请对方说慢一点","model":"parlez plus lentement s'il vous plaît","prompt":"请说得慢一点"}
+unit/about-you	["关于你","介绍自己。"]
+lesson/origin	["你来自哪里？",[]]
+step/origin/introduce:named:finland	{"introduce":"named:finland"}
+step/origin/introduce:named:germany	{"introduce":"named:germany"}
+step/origin/ask-origin-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方来自哪个国家。"},"help":null,"instruction":"初次见面，询问对方来自哪个国家","model":"De quel pays venez-vous ?","prompt":"你来自哪个国家？"}
+step/origin/ask-origin-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方来自哪个国家。"},"help":null,"instruction":"初次见面，询问对方来自哪个国家","model":"De quel pays venez-vous ?","prompt":"你来自哪个国家？"}
+step/origin/give-origin-finland-study	{"choices":[],"context":["De quel pays venez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"地点是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中给出的国家。"},"help":null,"instruction":"用完整的句子介绍自己","model":"je viens de Finlande","prompt":"我来自芬兰"}
+step/origin/give-origin-finland-typed-recall	{"choices":[],"context":["De quel pays venez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"地点是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中给出的国家。"},"help":null,"instruction":"用完整的句子介绍自己","model":"je viens de Finlande","prompt":"我来自芬兰"}
+step/origin/give-origin-germany-study	{"choices":[],"context":["De quel pays venez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"地点是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中给出的国家。"},"help":null,"instruction":"用完整的句子介绍自己","model":"je viens d'Allemagne","prompt":"我来自德国"}
+step/origin/give-origin-germany-typed-recall	{"choices":[],"context":["De quel pays venez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"地点是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中给出的国家。"},"help":null,"instruction":"用完整的句子介绍自己","model":"je viens d'Allemagne","prompt":"我来自德国"}
+lesson/residence	["你住在哪里？",[]]
+step/residence/introduce:named:helsinki	{"introduce":"named:helsinki"}
+step/residence/introduce:named:berlin	{"introduce":"named:berlin"}
+step/residence/ask-residence-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方现在住在哪个城市。"},"help":null,"instruction":"询问对方住在哪个城市","model":"Dans quelle ville habitez-vous ?","prompt":"你住在哪个城市？"}
+step/residence/ask-residence-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方现在住在哪个城市。"},"help":null,"instruction":"询问对方住在哪个城市","model":"Dans quelle ville habitez-vous ?","prompt":"你住在哪个城市？"}
+step/residence/give-residence-helsinki-study	{"choices":[],"context":["Dans quelle ville habitez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"地点是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中的居住城市。"},"help":null,"instruction":"用完整的句子回答","model":"j'habite à Helsinki","prompt":"我住在赫尔辛基"}
+step/residence/give-residence-helsinki-typed-recall	{"choices":[],"context":["Dans quelle ville habitez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"地点是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中的居住城市。"},"help":null,"instruction":"用完整的句子回答","model":"j'habite à Helsinki","prompt":"我住在赫尔辛基"}
+step/residence/give-residence-berlin-study	{"choices":[],"context":["Dans quelle ville habitez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"地点是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中的居住城市。"},"help":null,"instruction":"用完整的句子回答","model":"j'habite à Berlin","prompt":"我住在柏林"}
+step/residence/give-residence-berlin-typed-recall	{"choices":[],"context":["Dans quelle ville habitez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"地点是对的。这个练习需要用完整的句子回答。","conflicting":"请使用题目中的居住城市。"},"help":null,"instruction":"用完整的句子回答","model":"j'habite à Berlin","prompt":"我住在柏林"}
+lesson/spoken-languages	["你会说的语言",[]]
+step/spoken-languages/introduce:named:finnish-language	{"introduce":"named:finnish-language"}
+step/spoken-languages/introduce:named:german-language	{"introduce":"named:german-language"}
+step/spoken-languages/introduce:named:english-language	{"introduce":"named:english-language"}
+step/spoken-languages/ask-languages-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方会说哪些语言。"},"help":null,"instruction":"询问对方会说哪些语言","model":"Quelles langues parlez-vous ?","prompt":"你会说哪些语言？"}
+step/spoken-languages/ask-languages-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方会说哪些语言。"},"help":null,"instruction":"询问对方会说哪些语言","model":"Quelles langues parlez-vous ?","prompt":"你会说哪些语言？"}
+step/spoken-languages/speak-finnish-study	{"choices":[],"context":["Quelles langues parlez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"语言是对的。这个练习需要用完整的句子回答。","conflicting":"请表达你会说题目中的语言。"},"help":null,"instruction":"用完整的句子回答","model":"je parle finnois","prompt":"我会说芬兰语"}
+step/spoken-languages/speak-finnish-typed-recall	{"choices":[],"context":["Quelles langues parlez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"语言是对的。这个练习需要用完整的句子回答。","conflicting":"请表达你会说题目中的语言。"},"help":null,"instruction":"用完整的句子回答","model":"je parle finnois","prompt":"我会说芬兰语"}
+step/spoken-languages/speak-german-study	{"choices":[],"context":["Quelles langues parlez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"语言是对的。这个练习需要用完整的句子回答。","conflicting":"请表达你会说题目中的语言。"},"help":null,"instruction":"用完整的句子回答","model":"je parle allemand","prompt":"我会说德语"}
+step/spoken-languages/speak-german-typed-recall	{"choices":[],"context":["Quelles langues parlez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"语言是对的。这个练习需要用完整的句子回答。","conflicting":"请表达你会说题目中的语言。"},"help":null,"instruction":"用完整的句子回答","model":"je parle allemand","prompt":"我会说德语"}
+step/spoken-languages/speak-english-study	{"choices":[],"context":["Quelles langues parlez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"语言是对的。这个练习需要用完整的句子回答。","conflicting":"请表达你会说题目中的语言。"},"help":null,"instruction":"用完整的句子回答","model":"je parle anglais","prompt":"我会说英语"}
+step/spoken-languages/speak-english-typed-recall	{"choices":[],"context":["Quelles langues parlez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"语言是对的。这个练习需要用完整的句子回答。","conflicting":"请表达你会说题目中的语言。"},"help":null,"instruction":"用完整的句子回答","model":"je parle anglais","prompt":"我会说英语"}
+lesson/work-and-studies	["工作与学业",[]]
+step/work-and-studies/introduce:named:university-student	{"introduce":"named:university-student"}
+step/work-and-studies/introduce:named:teacher	{"introduce":"named:teacher"}
+step/work-and-studies/ask-role-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方的工作或学业。"},"help":null,"instruction":"询问对方的工作或学业","model":"Que faites-vous ?","prompt":"你做什么？"}
+step/work-and-studies/ask-role-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方的工作或学业。"},"help":null,"instruction":"询问对方的工作或学业","model":"Que faites-vous ?","prompt":"你做什么？"}
+step/work-and-studies/give-role-student-study	{"choices":[],"context":["Que faites-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"请核对身份，并使用肯定句。"},"help":null,"instruction":"工作或学业：用完整的句子回答","model":"je suis étudiant","prompt":"我是大学生"}
+step/work-and-studies/give-role-student-typed-recall	{"choices":[],"context":["Que faites-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"请核对身份，并使用肯定句。"},"help":null,"instruction":"工作或学业：用完整的句子回答","model":"je suis étudiant","prompt":"我是大学生"}
+step/work-and-studies/give-role-teacher-study	{"choices":[],"context":["Que faites-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"请核对身份，并使用肯定句。"},"help":null,"instruction":"工作或学业：用完整的句子回答","model":"je suis enseignant","prompt":"我是老师"}
+step/work-and-studies/give-role-teacher-typed-recall	{"choices":[],"context":["Que faites-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"请核对身份，并使用肯定句。"},"help":null,"instruction":"工作或学业：用完整的句子回答","model":"je suis enseignant","prompt":"我是老师"}
+lesson/interests	["兴趣",[]]
+step/interests/introduce:named:reading	{"introduce":"named:reading"}
+step/interests/introduce:named:walking	{"introduce":"named:walking"}
+step/interests/ask-interests-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方喜欢做什么。"},"help":null,"instruction":"询问对方喜欢做什么","model":"Qu'aimez-vous faire ?","prompt":"你喜欢做什么？"}
+step/interests/ask-interests-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问对方喜欢做什么。"},"help":null,"instruction":"询问对方喜欢做什么","model":"Qu'aimez-vous faire ?","prompt":"你喜欢做什么？"}
+step/interests/enjoy-reading-study	{"choices":[],"context":["Qu'aimez-vous faire ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"请表达你喜欢题目中的活动。"},"help":null,"instruction":"用完整的句子回答","model":"j'aime lire","prompt":"我喜欢阅读"}
+step/interests/enjoy-reading-typed-recall	{"choices":[],"context":["Qu'aimez-vous faire ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"请表达你喜欢题目中的活动。"},"help":null,"instruction":"用完整的句子回答","model":"j'aime lire","prompt":"我喜欢阅读"}
+step/interests/enjoy-walking-study	{"choices":[],"context":["Qu'aimez-vous faire ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"请表达你喜欢题目中的活动。"},"help":null,"instruction":"用完整的句子回答","model":"j'aime me promener","prompt":"我喜欢散步"}
+step/interests/enjoy-walking-typed-recall	{"choices":[],"context":["Qu'aimez-vous faire ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"请表达你喜欢题目中的活动。"},"help":null,"instruction":"用完整的句子回答","model":"j'aime me promener","prompt":"我喜欢散步"}
+unit/cafe	["在咖啡馆","点饮料并请求结账。"]
+lesson/cafe-orders	["点饮料",[]]
+step/cafe-orders/introduce:named:water	{"introduce":"named:water"}
+step/cafe-orders/introduce:named:tea	{"introduce":"named:tea"}
+step/cafe-orders/introduce:named:coffee	{"introduce":"named:coffee"}
+step/cafe-orders/glass-water-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"饮料或杯子不对。"},"help":null,"instruction":"在咖啡馆点饮料","model":"un verre d'eau s'il vous plaît","prompt":"一杯水，用玻璃杯"}
+step/cafe-orders/glass-water-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"饮料或杯子不对。"},"help":null,"instruction":"在咖啡馆点饮料","model":"un verre d'eau s'il vous plaît","prompt":"一杯水，用玻璃杯"}
+step/cafe-orders/cup-tea-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"饮料或杯子不对。"},"help":null,"instruction":"在咖啡馆点饮料","model":"une tasse de thé s'il vous plaît","prompt":"一杯茶，用茶杯"}
+step/cafe-orders/cup-tea-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"饮料或杯子不对。"},"help":null,"instruction":"在咖啡馆点饮料","model":"une tasse de thé s'il vous plaît","prompt":"一杯茶，用茶杯"}
+step/cafe-orders/cup-coffee-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"饮料或杯子不对。"},"help":null,"instruction":"在咖啡馆点饮料","model":"une tasse de café s'il vous plaît","prompt":"一杯咖啡，用茶杯"}
+step/cafe-orders/cup-coffee-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"饮料或杯子不对。"},"help":null,"instruction":"在咖啡馆点饮料","model":"une tasse de café s'il vous plaît","prompt":"一杯咖啡，用茶杯"}
+lesson/cafe-availability	["有什么？",["这个口语问句保留 vous avez 的词序，句末用升调。饮料用 du thé 或 du café。","否定回答用 n' … pas 包围 avons，并把 du 改为 de：nous n'avons pas de …"]]
+note/cafe-availability/ask-tea-study	"这个口语问句保留 vous avez 的词序，句末用升调。饮料用 du thé 或 du café。"
+note/cafe-availability/unavailable-tea-study	"否定回答用 n' … pas 包围 avons，并把 du 改为 de：nous n'avons pas de …"
+step/cafe-availability/ask-tea-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问这种饮料。"},"help":null,"instruction":"在咖啡馆询问","model":"Vous avez du thé ?","prompt":"有茶吗？"}
+step/cafe-availability/ask-tea-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问这种饮料。"},"help":null,"instruction":"在咖啡馆询问","model":"Vous avez du thé ?","prompt":"有茶吗？"}
+step/cafe-availability/ask-coffee-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请询问这种饮料。"},"help":null,"instruction":"在咖啡馆询问","model":"Vous avez du café ?","prompt":"有咖啡吗？"}
+step/cafe-availability/available-tea-study	{"choices":[],"context":["Vous avez du thé ?"],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和供应情况。"},"help":null,"instruction":"以咖啡馆服务员的身份回答","model":"nous avons du thé","prompt":"有茶"}
+step/cafe-availability/available-tea-typed-recall	{"choices":[],"context":["Vous avez du thé ?"],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和供应情况。"},"help":null,"instruction":"以咖啡馆服务员的身份回答","model":"nous avons du thé","prompt":"有茶"}
+step/cafe-availability/unavailable-tea-study	{"choices":[],"context":["Vous avez du thé ?"],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和供应情况。"},"help":null,"instruction":"以咖啡馆服务员的身份回答","model":"nous n'avons pas de thé","prompt":"没有茶"}
+step/cafe-availability/unavailable-tea-typed-recall	{"choices":[],"context":["Vous avez du thé ?"],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和供应情况。"},"help":null,"instruction":"以咖啡馆服务员的身份回答","model":"nous n'avons pas de thé","prompt":"没有茶"}
+step/cafe-availability/available-coffee-study	{"choices":[],"context":["Vous avez du café ?"],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和供应情况。"},"help":null,"instruction":"以咖啡馆服务员的身份回答","model":"nous avons du café","prompt":"有咖啡"}
+step/cafe-availability/available-coffee-typed-recall	{"choices":[],"context":["Vous avez du café ?"],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和供应情况。"},"help":null,"instruction":"以咖啡馆服务员的身份回答","model":"nous avons du café","prompt":"有咖啡"}
+lesson/cafe-preferences	["喜好",["用 ne … pas 包围动词。aime 前的 ne 缩写为 n'。饮料名称前保留冠词：le café、le thé。"]]
+note/cafe-preferences/likes-coffee-study	"用 ne … pas 包围动词。aime 前的 ne 缩写为 n'。饮料名称前保留冠词：le café、le thé。"
+step/cafe-preferences/likes-coffee-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和喜好。"},"help":null,"instruction":"喜好","model":"j'aime le café","prompt":"我喜欢咖啡"}
+step/cafe-preferences/likes-coffee-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和喜好。"},"help":null,"instruction":"喜好","model":"j'aime le café","prompt":"我喜欢咖啡"}
+step/cafe-preferences/does-not-like-coffee-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和喜好。"},"help":null,"instruction":"喜好","model":"je n'aime pas le café","prompt":"我不喜欢咖啡"}
+step/cafe-preferences/does-not-like-coffee-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和喜好。"},"help":null,"instruction":"喜好","model":"je n'aime pas le café","prompt":"我不喜欢咖啡"}
+step/cafe-preferences/likes-tea-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和喜好。"},"help":null,"instruction":"喜好","model":"j'aime le thé","prompt":"我喜欢茶"}
+step/cafe-preferences/likes-tea-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和喜好。"},"help":null,"instruction":"喜好","model":"j'aime le thé","prompt":"我喜欢茶"}
+step/cafe-preferences/does-not-like-tea-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请核对饮料和喜好。"},"help":null,"instruction":"喜好","model":"je n'aime pas le thé","prompt":"我不喜欢茶"}
+lesson/cafe-bill	["请求结账",[]]
+step/cafe-bill/bill-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请表达结账的意思。"},"help":null,"instruction":"请求结账","model":"l'addition s'il vous plaît","prompt":"请结账"}
+step/cafe-bill/bill-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请表达结账的意思。"},"help":null,"instruction":"请求结账","model":"l'addition s'il vous plaît","prompt":"请结账"}
+unit/places	["出行","寻找地点，谈论出行计划。"]
+lesson/locations	["在哪里？",[]]
+step/locations/introduce:named:railway-station	{"introduce":"named:railway-station"}
+step/locations/introduce:named:hotel	{"introduce":"named:hotel"}
+step/locations/introduce:named:toilets	{"introduce":"named:toilets"}
+step/locations/ask-location-station-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"询问地点在哪里","model":"Où est la gare ?","prompt":"火车站在哪里？"}
+step/locations/ask-location-station-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"询问地点在哪里","model":"Où est la gare ?","prompt":"火车站在哪里？"}
+step/locations/ask-location-toilet-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"询问地点在哪里","model":"Où sont les toilettes ?","prompt":"厕所在哪里？"}
+step/locations/ask-location-toilet-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"询问地点在哪里","model":"Où sont les toilettes ?","prompt":"厕所在哪里？"}
+step/locations/locate-hotel-here-study	{"choices":[],"context":["Où est l'hôtel ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"这里指你所在的位置。请用完整的句子回答。","model":"l'hôtel est ici","prompt":"旅馆在这里"}
+step/locations/locate-hotel-here-typed-recall	{"choices":[],"context":["Où est l'hôtel ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"这里指你所在的位置。请用完整的句子回答。","model":"l'hôtel est ici","prompt":"旅馆在这里"}
+step/locations/locate-hotel-near-station-study	{"choices":[],"context":["Où est l'hôtel ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"用完整的句子说明位置","model":"l'hôtel est près de la gare","prompt":"旅馆在火车站附近"}
+step/locations/locate-hotel-near-station-typed-recall	{"choices":[],"context":["Où est l'hôtel ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"用完整的句子说明位置","model":"l'hôtel est près de la gare","prompt":"旅馆在火车站附近"}
+step/locations/locate-toilet-here-study	{"choices":[],"context":["Où sont les toilettes ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"这里指你所在的位置。请用完整的句子回答。","model":"les toilettes sont ici","prompt":"厕所在这里"}
+step/locations/locate-toilet-here-typed-recall	{"choices":[],"context":["Où sont les toilettes ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"这里指你所在的位置。请用完整的句子回答。","model":"les toilettes sont ici","prompt":"厕所在这里"}
+step/locations/locate-toilet-near-station-study	{"choices":[],"context":["Où sont les toilettes ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"用完整的句子说明位置","model":"les toilettes sont près de la gare","prompt":"厕所在火车站附近"}
+step/locations/locate-toilet-near-station-typed-recall	{"choices":[],"context":["Où sont les toilettes ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查地点及其位置。"},"help":null,"instruction":"用完整的句子说明位置","model":"les toilettes sont près de la gare","prompt":"厕所在火车站附近"}
+lesson/destinations	["你想去哪里？",[]]
+step/destinations/destination-station-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"说出你想去哪里，而不是你在哪里。"},"help":null,"instruction":"用完整的句子说出目的地","model":"je veux aller à la gare","prompt":"我想去火车站"}
+step/destinations/destination-station-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"说出你想去哪里，而不是你在哪里。"},"help":null,"instruction":"用完整的句子说出目的地","model":"je veux aller à la gare","prompt":"我想去火车站"}
+step/destinations/destination-hotel-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"说出你想去哪里，而不是你在哪里。"},"help":null,"instruction":"用完整的句子说出目的地","model":"je veux aller à l'hôtel","prompt":"我想去旅馆"}
+step/destinations/destination-hotel-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"说出你想去哪里，而不是你在哪里。"},"help":null,"instruction":"用完整的句子说出目的地","model":"je veux aller à l'hôtel","prompt":"我想去旅馆"}
+lesson/transport	["你怎么去？",[]]
+step/transport/introduce:named:bus	{"introduce":"named:bus"}
+step/transport/introduce:named:train	{"introduce":"named:train"}
+step/transport/ask-transport-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查出行方式。"},"help":null,"instruction":"下次出行：询问对方怎么去","model":"Comment voyagerez-vous ?","prompt":"你怎么去？"}
+step/transport/ask-transport-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查出行方式。"},"help":null,"instruction":"下次出行：询问对方怎么去","model":"Comment voyagerez-vous ?","prompt":"你怎么去？"}
+step/transport/travel-by-bus-study	{"choices":[],"context":["Comment voyagerez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查出行方式。"},"help":null,"instruction":"下次出行：用完整的句子回答","model":"je voyagerai en bus","prompt":"我坐公共汽车"}
+step/transport/travel-by-bus-typed-recall	{"choices":[],"context":["Comment voyagerez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查出行方式。"},"help":null,"instruction":"下次出行：用完整的句子回答","model":"je voyagerai en bus","prompt":"我坐公共汽车"}
+step/transport/travel-by-train-study	{"choices":[],"context":["Comment voyagerez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查出行方式。"},"help":null,"instruction":"下次出行：用完整的句子回答","model":"je voyagerai en train","prompt":"我坐火车"}
+step/transport/travel-by-train-typed-recall	{"choices":[],"context":["Comment voyagerez-vous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查出行方式。"},"help":null,"instruction":"下次出行：用完整的句子回答","model":"je voyagerai en train","prompt":"我坐火车"}
+unit/shopping	["购物","提出购买要求。"]
+lesson/quantities	["要几个？",["比较 une pomme 和 deux pommes。deux 或 trois 后用复数 pommes 或 billets；词尾的 s 不发音。"]]
+note/quantities/request-two-apple-study	"比较 une pomme 和 deux pommes。deux 或 trois 后用复数 pommes 或 billets；词尾的 s 不发音。"
+step/quantities/introduce:named:travel-ticket	{"introduce":"named:travel-ticket"}
+step/quantities/introduce:lexical:apple_N	{"introduce":"lexical:apple_N"}
+step/quantities/request-one-apple-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品和数量。"},"help":null,"instruction":"向售货员提出购买要求","model":"une pomme s'il vous plaît","prompt":"一个苹果"}
+step/quantities/request-one-apple-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品和数量。"},"help":null,"instruction":"向售货员提出购买要求","model":"une pomme s'il vous plaît","prompt":"一个苹果"}
+step/quantities/request-two-apple-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品和数量。"},"help":null,"instruction":"向售货员提出购买要求","model":"deux pommes s'il vous plaît","prompt":"两个苹果"}
+step/quantities/request-two-apple-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品和数量。"},"help":null,"instruction":"向售货员提出购买要求","model":"deux pommes s'il vous plaît","prompt":"两个苹果"}
+step/quantities/request-two-travel-ticket-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品和数量。"},"help":null,"instruction":"购买车票","model":"deux billets s'il vous plaît","prompt":"两张车票"}
+step/quantities/request-two-travel-ticket-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品和数量。"},"help":null,"instruction":"购买车票","model":"deux billets s'il vous plaît","prompt":"两张车票"}
+step/quantities/request-three-travel-ticket-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品和数量。"},"help":null,"instruction":"购买车票","model":"trois billets s'il vous plaît","prompt":"三张车票"}
+step/quantities/request-three-travel-ticket-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品和数量。"},"help":null,"instruction":"购买车票","model":"trois billets s'il vous plaît","prompt":"三张车票"}
+step/quantities/request-three-apple-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品和数量。"},"help":null,"instruction":"向售货员提出购买要求","model":"trois pommes s'il vous plaît","prompt":"三个苹果"}
+lesson/prices	["多少钱？",[]]
+step/prices/ask-price-one-apple-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"向售货员询问总价（欧元）","model":"Combien coûte une pomme ?","prompt":"一个苹果要多少钱？"}
+step/prices/ask-price-one-apple-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"向售货员询问总价（欧元）","model":"Combien coûte une pomme ?","prompt":"一个苹果要多少钱？"}
+step/prices/ask-price-two-travel-ticket-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"向售货员询问总价（欧元）。车票。","model":"Combien coûtent deux billets ?","prompt":"两张车票要多少钱？"}
+step/prices/ask-price-two-travel-ticket-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"向售货员询问总价（欧元）。车票。","model":"Combien coûtent deux billets ?","prompt":"两张车票要多少钱？"}
+step/prices/give-price-one-apple-one-euro-study	{"choices":[],"context":["Combien coûte une pomme ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"售货员：用完整的句子报出总价（欧元）","model":"une pomme coûte un euro","prompt":"一个苹果要一欧元"}
+step/prices/give-price-one-apple-one-euro-typed-recall	{"choices":[],"context":["Combien coûte une pomme ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"售货员：用完整的句子报出总价（欧元）","model":"une pomme coûte un euro","prompt":"一个苹果要一欧元"}
+step/prices/give-price-one-apple-two-euros-study	{"choices":[],"context":["Combien coûte une pomme ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"售货员：用完整的句子报出总价（欧元）","model":"une pomme coûte deux euros","prompt":"一个苹果要两欧元"}
+step/prices/give-price-one-apple-two-euros-typed-recall	{"choices":[],"context":["Combien coûte une pomme ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"售货员：用完整的句子报出总价（欧元）","model":"une pomme coûte deux euros","prompt":"一个苹果要两欧元"}
+step/prices/give-price-two-travel-ticket-five-euros-study	{"choices":[],"context":["Combien coûtent deux billets ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"售货员：用完整的句子报出总价（欧元）。车票。","model":"deux billets coûtent cinq euros","prompt":"两张车票要五欧元"}
+step/prices/give-price-two-travel-ticket-five-euros-typed-recall	{"choices":[],"context":["Combien coûtent deux billets ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"售货员：用完整的句子报出总价（欧元）。车票。","model":"deux billets coûtent cinq euros","prompt":"两张车票要五欧元"}
+step/prices/give-price-two-travel-ticket-ten-euros-study	{"choices":[],"context":["Combien coûtent deux billets ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"售货员：用完整的句子报出总价（欧元）。车票。","model":"deux billets coûtent dix euros","prompt":"两张车票要十欧元"}
+step/prices/give-price-two-travel-ticket-ten-euros-typed-recall	{"choices":[],"context":["Combien coûtent deux billets ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查物品、数量和总价。"},"help":null,"instruction":"售货员：用完整的句子报出总价（欧元）。车票。","model":"deux billets coûtent dix euros","prompt":"两张车票要十欧元"}
+lesson/identification	["这和那",[]]
+step/identification/identify-close-by-apple-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查你在说哪件物品。"},"help":null,"instruction":"你身边：用完整的句子说出所指物品是什么","model":"c'est une pomme","prompt":"一个苹果"}
+step/identification/identify-close-by-apple-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查你在说哪件物品。"},"help":null,"instruction":"你身边：用完整的句子说出所指物品是什么","model":"c'est une pomme","prompt":"一个苹果"}
+step/identification/identify-over-there-travel-ticket-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查你在说哪件物品。"},"help":null,"instruction":"远处：用完整的句子说出所指物品是什么。车票。","model":"c'est un billet","prompt":"一张车票"}
+step/identification/identify-over-there-travel-ticket-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查你在说哪件物品。"},"help":null,"instruction":"远处：用完整的句子说出所指物品是什么。车票。","model":"c'est un billet","prompt":"一张车票"}
+step/identification/identify-over-there-apple-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查你在说哪件物品。"},"help":null,"instruction":"远处：用完整的句子说出所指物品是什么","model":"c'est une pomme","prompt":"一个苹果"}
+step/identification/identify-close-by-travel-ticket-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查你在说哪件物品。"},"help":null,"instruction":"你身边：用完整的句子说出所指物品是什么。车票。","model":"c'est un billet","prompt":"一张车票"}
+unit/time	["时间与计划","谈论时间和安排。"]
+lesson/clock	["现在几点？",[]]
+step/clock/ask-clock-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查时间，以及是在提问还是回答。"},"help":null,"instruction":"询问现在几点","model":"Quelle heure est-il ?","prompt":"现在是几点？"}
+step/clock/ask-clock-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查时间，以及是在提问还是回答。"},"help":null,"instruction":"询问现在几点","model":"Quelle heure est-il ?","prompt":"现在是几点？"}
+step/clock/tell-clock-09:00-study	{"choices":[],"context":["Quelle heure est-il ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查时间，以及是在提问还是回答。"},"help":null,"instruction":"上午：用完整的句子报时","model":"il est neuf heures","prompt":"09:00"}
+step/clock/tell-clock-09:00-typed-recall	{"choices":[],"context":["Quelle heure est-il ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查时间，以及是在提问还是回答。"},"help":null,"instruction":"上午：用完整的句子报时","model":"il est neuf heures","prompt":"09:00"}
+step/clock/tell-clock-15:00-study	{"choices":[],"context":["Quelle heure est-il ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查时间，以及是在提问还是回答。"},"help":null,"instruction":"下午：用完整的句子报时","model":"il est quinze heures","prompt":"15:00"}
+step/clock/tell-clock-15:00-typed-recall	{"choices":[],"context":["Quelle heure est-il ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查时间，以及是在提问还是回答。"},"help":null,"instruction":"下午：用完整的句子报时","model":"il est quinze heures","prompt":"15:00"}
+lesson/meeting-day	["我们哪天见面？",[]]
+step/meeting-day/introduce:named:monday	{"introduce":"named:monday"}
+step/meeting-day/introduce:named:tuesday	{"introduce":"named:tuesday"}
+step/meeting-day/ask-meeting-day-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：询问哪天","model":"Quel jour nous retrouvons-nous ?","prompt":"我们哪天见面？"}
+step/meeting-day/ask-meeting-day-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：询问哪天","model":"Quel jour nous retrouvons-nous ?","prompt":"我们哪天见面？"}
+step/meeting-day/meeting-day-monday-study	{"choices":[],"context":["Quel jour nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：用完整的句子回答","model":"nous nous retrouvons lundi","prompt":"星期一"}
+step/meeting-day/meeting-day-monday-typed-recall	{"choices":[],"context":["Quel jour nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：用完整的句子回答","model":"nous nous retrouvons lundi","prompt":"星期一"}
+step/meeting-day/meeting-day-tuesday-study	{"choices":[],"context":["Quel jour nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：用完整的句子回答","model":"nous nous retrouvons mardi","prompt":"星期二"}
+step/meeting-day/meeting-day-tuesday-typed-recall	{"choices":[],"context":["Quel jour nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：用完整的句子回答","model":"nous nous retrouvons mardi","prompt":"星期二"}
+lesson/meeting-time	["我们几点见面？",[]]
+step/meeting-time/ask-meeting-time-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：询问几点","model":"À quelle heure nous retrouvons-nous ?","prompt":"我们几点见面？"}
+step/meeting-time/ask-meeting-time-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：询问几点","model":"À quelle heure nous retrouvons-nous ?","prompt":"我们几点见面？"}
+step/meeting-time/meeting-time-09:00-study	{"choices":[],"context":["À quelle heure nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面 (上午)：用完整的句子回答","model":"nous nous retrouvons à neuf heures","prompt":"09:00"}
+step/meeting-time/meeting-time-09:00-typed-recall	{"choices":[],"context":["À quelle heure nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面 (上午)：用完整的句子回答","model":"nous nous retrouvons à neuf heures","prompt":"09:00"}
+step/meeting-time/meeting-time-15:00-study	{"choices":[],"context":["À quelle heure nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面 (下午)：用完整的句子回答","model":"nous nous retrouvons à quinze heures","prompt":"15:00"}
+step/meeting-time/meeting-time-15:00-typed-recall	{"choices":[],"context":["À quelle heure nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面 (下午)：用完整的句子回答","model":"nous nous retrouvons à quinze heures","prompt":"15:00"}
+lesson/meeting-place	["我们在哪里见面？",[]]
+step/meeting-place/ask-meeting-place-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：询问在哪里","model":"Où nous retrouvons-nous ?","prompt":"我们在哪里见面？"}
+step/meeting-place/ask-meeting-place-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：询问在哪里","model":"Où nous retrouvons-nous ?","prompt":"我们在哪里见面？"}
+step/meeting-place/meeting-place-station-study	{"choices":[],"context":["Où nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：用完整的句子回答","model":"nous nous retrouvons à la gare","prompt":"火车站"}
+step/meeting-place/meeting-place-station-typed-recall	{"choices":[],"context":["Où nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：用完整的句子回答","model":"nous nous retrouvons à la gare","prompt":"火车站"}
+step/meeting-place/meeting-place-hotel-study	{"choices":[],"context":["Où nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：用完整的句子回答","model":"nous nous retrouvons à l'hôtel","prompt":"旅馆"}
+step/meeting-place/meeting-place-hotel-typed-recall	{"choices":[],"context":["Où nous retrouvons-nous ?"],"explanation":"","feedback":{"achieved":"正确。","appropriate-alternative":"这个简短回答是对的。这个练习需要用完整的句子回答。","conflicting":"检查见面的日期、时间或地点，以及是在提问还是回答。"},"help":null,"instruction":"已约好的见面：用完整的句子回答","model":"nous nous retrouvons à l'hôtel","prompt":"旅馆"}
+unit/practical	["实用请求","提出订房要求，寻求日常帮助。"]
+lesson/hotel-room	["酒店订房",[]]
+step/hotel-room/request-room-one-nights-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查订房要求和住宿晚数。"},"help":null,"instruction":"在酒店——提出订房要求","model":"une chambre pour une nuit s'il vous plaît","prompt":"我想要一间房间，住一晚"}
+step/hotel-room/request-room-one-nights-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查订房要求和住宿晚数。"},"help":null,"instruction":"在酒店——提出订房要求","model":"une chambre pour une nuit s'il vous plaît","prompt":"我想要一间房间，住一晚"}
+step/hotel-room/request-room-two-nights-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查订房要求和住宿晚数。"},"help":null,"instruction":"在酒店——提出订房要求","model":"une chambre pour deux nuits s'il vous plaît","prompt":"我想要一间房间，住两晚"}
+step/hotel-room/request-room-two-nights-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"检查订房要求和住宿晚数。"},"help":null,"instruction":"在酒店——提出订房要求","model":"une chambre pour deux nuits s'il vous plaît","prompt":"我想要一间房间，住两晚"}
+lesson/everyday-help	["寻求帮助",[]]
+step/everyday-help/request-help-study	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请别人帮助你，而不是主动帮助别人。"},"help":null,"instruction":"寻求日常帮助","model":"Pouvez-vous m'aider ?","prompt":"你能帮我吗？"}
+step/everyday-help/request-help-typed-recall	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。","conflicting":"请别人帮助你，而不是主动帮助别人。"},"help":null,"instruction":"寻求日常帮助","model":"Pouvez-vous m'aider ?","prompt":"你能帮我吗？"}
+word/lexical:Apology_Phrase	["Pardon",["对不起"],null,"表达歉意。"]
+word/lexical:Gratitude_Phrase	["Merci",["谢谢"],null,null]
+word/lexical:Greeting_Phrase	["Bonjour",["你好"],null,null]
+word/lexical:Leaving_Phrase	["Au revoir",["再见"],null,null]
+word/lexical:PoliteAttention_Phrase	["Excusez-moi",["请问"],null,"引起对方的注意。"]
+word/lexical:ThanksResponse_Phrase	["De rien",["不客气"],null,"回应别人的感谢。"]
+word/lexical:apple_N	["pomme",["苹果"],null,null]
+word/lexical:come_V	["venir",["来"],null,null]
+word/lexical:work_V	["travailler",["工作"],null,null]
+word/named:ask-for-bill	["l'addition s'il vous plaît",["请结账"],null,null]
+word/named:ask-for-help	["Pouvez-vous m'aider ?",["你能帮我吗？"],null,null]
+word/named:ask-name	["Comment vous appelez-vous ?",["你叫什么？"],null,null]
+word/named:ask-time	["Quelle heure est-il ?",["现在是几点？"],null,null]
+word/named:ask-to-repeat	["répétez cela s'il vous plaît",["请再说一遍"],null,null]
+word/named:ask-to-slow-down	["parlez plus lentement s'il vous plaît",["请说得慢一点"],null,null]
+word/named:berlin	["Berlin",["柏林"],null,null]
+word/named:bus	["le bus",["公共汽车"],null,null]
+word/named:coffee	["le café",["咖啡"],null,null]
+word/named:english-language	["l'anglais",["英语"],null,null]
+word/named:finland	["Finlande",["芬兰"],null,null]
+word/named:finnish-language	["le finnois",["芬兰语"],null,null]
+word/named:german-language	["l'allemand",["德语"],null,null]
+word/named:germany	["Allemagne",["德国"],null,null]
+word/named:helsinki	["Helsinki",["赫尔辛基"],null,null]
+word/named:hotel	["l'hôtel",["旅馆"],null,null]
+word/named:monday	["le lundi",["星期一"],null,null]
+word/named:railway-station	["la gare",["火车站"],null,null]
+word/named:reading	["lire",["阅读"],null,null]
+word/named:tea	["le thé",["茶"],null,null]
+word/named:teacher	["un enseignant",["老师"],null,null]
+word/named:toilets	["les toilettes",["厕所"],null,null]
+word/named:train	["le train",["火车"],null,null]
+word/named:travel-ticket	["un billet",["一张车票"],null,null]
+word/named:tuesday	["le mardi",["星期二"],null,null]
+word/named:university-student	["un étudiant",["大学生"],null,null]
+word/named:walking	["se promener",["散步"],null,null]
+word/named:water	["l'eau",["水"],null,null]
+review/affirmative-reply/1	{"choices":[],"context":["你有书吗？"],"explanation":"有","feedback":{"achieved":"正确。","conflicting":"这个回答表达了相反的意思。"},"help":null,"instruction":"肯定地回答。","model":"oui","prompt":"Tu as un livre ?"}
+review/negative-reply/1	{"choices":[],"context":["你有书吗？"],"explanation":"没有","feedback":{"achieved":"正确。","conflicting":"这个回答表达了相反的意思。"},"help":null,"instruction":"否定地回答。","model":"non","prompt":"Tu as un livre ?"}
+check/first-contact/1/first-contact	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。"},"help":null,"instruction":"写出对应的表达。","model":"Bonjour","prompt":"你好"}
+check/first-contact/2/first-contact	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。"},"help":null,"instruction":"写出对应的表达。","model":"Au revoir","prompt":"再见"}
+check/first-contact/3/first-contact	{"choices":[],"context":[],"explanation":"","feedback":{"achieved":"正确。"},"help":null,"instruction":"写出对应的表达。","model":"Merci","prompt":"谢谢"}
+check/first-contact/4/first-contact	{"choices":[],"context":["回应别人的感谢。"],"explanation":"","feedback":{"achieved":"正确。"},"help":null,"instruction":"写出对应的表达。","model":"De rien","prompt":"不客气"}
+check/first-contact/5/first-contact	{"choices":[],"context":["引起对方的注意。"],"explanation":"","feedback":{"achieved":"正确。"},"help":null,"instruction":"写出对应的表达。","model":"Excusez-moi","prompt":"请问"}
+check/first-contact/6/first-contact	{"choices":[],"context":["表达歉意。"],"explanation":"","feedback":{"achieved":"正确。"},"help":null,"instruction":"写出对应的表达。","model":"Pardon","prompt":"对不起"}
+check/first-contact/7/everyday-replies	{"choices":[],"context":["你有书吗？"],"explanation":"有","feedback":{"achieved":"正确。","conflicting":"这个回答表达了相反的意思。"},"help":null,"instruction":"肯定地回答。","model":"oui","prompt":"Tu as un livre ?"}
+check/first-contact/8/everyday-replies	{"choices":[],"context":["你有书吗？"],"explanation":"没有","feedback":{"achieved":"正确。","conflicting":"这个回答表达了相反的意思。"},"help":null,"instruction":"否定地回答。","model":"non","prompt":"Tu as un livre ?"}

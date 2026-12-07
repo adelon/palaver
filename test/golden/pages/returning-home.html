@@ -1,0 +1,129 @@
+
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="htmx-config" content="{&quot;includeIndicatorCSS&quot;:false}">
+<title>Home - Palaver
+</title>
+<link rel="stylesheet" href="/static/palaver.css">
+<script src="/static/htmx.min.js">
+</script>
+<script src="/static/palaver.js">
+</script>
+<script src="/static/hanzi-writer.js">
+</script>
+<script src="/static/palaver-script.js">
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content
+</a>
+<aside class="app-sidebar">
+<nav class="site-nav" aria-label="Primary">
+<a href="/" class="site-nav__link">Home
+</a>
+</nav>
+</aside>
+<div class="app-content">
+<header class="app-toolbar">
+<form class="language-selector" method="post" action="/preferences">
+<input type="hidden" name="csrf" value="example-csrf">
+<label class="language-selector__label" for="cue-language">I speak
+</label>
+<select class="language-selector__select" id="cue-language" name="language" data-auto-submit="true">
+<option value="en" lang="en" selected="selected">English
+</option>
+<option value="sv" lang="sv">Svenska
+</option>
+<option value="de" lang="de">Deutsch
+</option>
+<option value="fi" lang="fi">Suomi
+</option>
+<option value="cs" lang="cs">Čeština
+</option>
+<option value="cmn-Hans" lang="cmn-Hans">简体中文
+</option>
+<option value="fr" lang="fr">Français
+</option>
+</select>
+<button class="language-selector__submit" type="submit">Apply
+</button>
+</form>
+</header>
+<main id="main-content" class="page-main" lang="en">
+<section class="home-view">
+<header class="page-heading">
+<h1 id="home-title">Your courses
+</h1>
+</header>
+<section class="home-course-group" id="active-courses" aria-labelledby="home-title">
+<div class="course-list">
+<article class="course-summary">
+<a class="course-summary__link" href="/courses/a1-de">
+<h2 class="course-summary__title">German
+</h2>
+<p class="course-summary__progress">
+<span>Course progress
+</span>
+<strong>4%
+</strong>
+</p>
+<span class="course-summary__arrow" aria-hidden="true">
+</span>
+</a>
+</article>
+</div>
+</section>
+<section class="home-course-group" id="new-courses" aria-labelledby="new-courses-title">
+<h2 class="home-course-group__title" id="new-courses-title">Start a new course
+</h2>
+<div class="course-list">
+<article class="course-summary course-summary--unstarted">
+<a class="course-summary__link" href="/courses/a1-cs">
+<h3 class="course-summary__title">Czech
+</h3>
+<span class="course-summary__arrow" aria-hidden="true">
+</span>
+</a>
+</article>
+<article class="course-summary course-summary--unstarted">
+<a class="course-summary__link" href="/courses/a1-fi">
+<h3 class="course-summary__title">Finnish
+</h3>
+<span class="course-summary__arrow" aria-hidden="true">
+</span>
+</a>
+</article>
+<article class="course-summary course-summary--unstarted">
+<a class="course-summary__link" href="/courses/a1-fr">
+<h3 class="course-summary__title">French
+</h3>
+<span class="course-summary__arrow" aria-hidden="true">
+</span>
+</a>
+</article>
+<article class="course-summary course-summary--unstarted">
+<a class="course-summary__link" href="/courses/mandarin-writing">
+<h3 class="course-summary__title">Mandarin
+</h3>
+<span class="course-summary__arrow" aria-hidden="true">
+</span>
+</a>
+</article>
+<article class="course-summary course-summary--unstarted">
+<a class="course-summary__link" href="/courses/a1-sv">
+<h3 class="course-summary__title">Swedish
+</h3>
+<span class="course-summary__arrow" aria-hidden="true">
+</span>
+</a>
+</article>
+</div>
+</section>
+</section>
+</main>
+</div>
+</body>
+</html>

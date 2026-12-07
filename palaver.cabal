@@ -1,0 +1,321 @@
+cabal-version: 3.8
+name: palaver
+version: 0.1.0.0
+synopsis: Grammar-based language lessons and vocabulary practice
+description:
+    A web app for learning languages with guided lessons, short everyday
+    exchanges, interlinear stories, spaced vocabulary review and Hanzi writing
+    practice. Word forms and translations come from Grammatical Framework grammars.
+license: BSD-3-Clause
+license-files: LICENSE, gf/licenses/GF-RGL-LICENSE
+build-type: Simple
+tested-with: GHC == 9.6.7
+extra-source-files:
+    README.md
+    Makefile
+    cabal.project
+    gf/**/*.gf
+    gf/*.txt
+    scripts/*.sh
+    scripts/**/*.py
+    test/*.sh
+    schema/README.md
+    static/htmx.md
+    static/licenses/htmx.LICENSE
+    test/fixtures/fsrs/README.md
+    test/fixtures/fsrs/generate_v6_3_2.py
+    workers/**/*.py
+    requirements-macos.lock.txt
+    voices/2wav.sh
+    src/Palaver/Copy/GLOSSARY.md
+    test/golden/description.json
+    test/golden/review/*.json
+    test/golden/exercise/*.html
+    test/golden/pages/*.html
+    test/golden/course/**/*.txt
+    test/fixtures/migration/*.sql
+    test/fixtures/fsrs/v6.3.2.jsonl
+data-files:
+    workers/tts/config.json
+    schema/migrations/*.sql
+    schema/learning-baseline.sql
+    static/hanzi-writer.js
+    static/hanzi-phrasebook.json
+    static/hanzi-writer.md
+    static/licenses/hanzi-writer-MIT.txt
+    static/licenses/hanzi-writer-data-ARPHIC.txt
+    static/htmx.min.js
+    static/palaver.css
+    static/palaver.js
+    static/palaver-script.js
+    assets/arrow-right.svg
+    assets/DynaPuff/DynaPuff-variable.ttf
+    assets/DynaPuff/OFL.txt
+    assets/Nunito/Nunito-Variable.ttf
+    assets/Nunito/Nunito-Italic-Variable.ttf
+    assets/Nunito/OFL.txt
+
+common common-settings
+  default-language: GHC2021
+  default-extensions:
+      DerivingStrategies
+      GeneralizedNewtypeDeriving
+      OverloadedStrings
+  ghc-options:
+      -Wall
+      -Werror=unused-top-binds
+      -Werror=unused-imports
+      -Werror=unused-local-binds
+      -Werror=name-shadowing
+      -Wcompat
+      -Werror=incomplete-patterns
+      -Werror=missing-fields
+      -Werror=incomplete-record-updates
+      -Wunused-packages
+      -Wincomplete-uni-patterns
+      -Wredundant-constraints
+  build-depends: base >= 4.17 && < 5
+
+library
+  import: common-settings
+  hs-source-dirs: src
+  ghc-options:
+      -Wmissing-export-lists
+  build-depends:
+      aeson
+    , array
+    , bytestring
+    , containers
+    , cookie
+    , cryptohash-sha256
+    , deepseq
+    , direct-sqlite
+    , entropy
+    , exceptions
+    , filepath
+    , gf >= 3.12 && < 3.13
+    , http-client
+    , http-types
+    , lucid2
+    , pretty
+    , random >= 1.2
+    , random-shuffle
+    , sqlite-simple
+    , text
+    , time
+    , transformers
+    , twain
+    , unicode-transforms >= 0.4 && < 0.5
+    , wai
+    , warp
+  autogen-modules:
+      Paths_palaver
+  other-modules:
+      Palaver.Web.Learning.View.Error
+      Palaver.Web.Learning.View.Controls
+      Palaver.Web.Learning.View.Navigation
+      Palaver.Web.Learning.View.Home
+      Palaver.Web.Learning.View.Course
+      Palaver.Web.Learning.View.Vocabulary
+      Palaver.Web.Learning.View.Practice
+      Palaver.Web.Learning.View.Session
+      Palaver.Web.Learning.View.Production
+      Palaver.Web.Learning.View.Matching
+      Palaver.Web.Learning.View.Writing
+      Paths_palaver
+      Palaver.Content.Course.Internal
+      Palaver.Random
+  exposed-modules:
+      FSRS.Json
+      FSRS.Model
+      FSRS.Scheduler
+      FSRS.Types
+      Palaver.App
+      Palaver.Assets
+      Palaver.Config
+      Palaver.Content.Localized
+      Palaver.Content.Surface
+      Palaver.Content.Id
+      Palaver.Content.Compile
+      Palaver.Content.Communication
+      Palaver.Content.Communication.Address
+      Palaver.Content.Communication.Everyday
+      Palaver.Content.Communication.Everyday.Case
+      Palaver.Content.Communication.Everyday.Copy
+      Palaver.Content.Communication.Material
+      Palaver.Content.Communication.Phrase
+      Palaver.Content.Communication.Response
+      Palaver.Content.Course
+      Palaver.Content.Curriculum.Shared
+      Palaver.Content.Curriculum
+      Palaver.Content.Curriculum.Everyday
+      Palaver.Content.Curriculum.Grammar
+      Palaver.Content.Curriculum.Swedish
+      Palaver.Content.Curriculum.German
+      Palaver.Content.Curriculum.Mandarin
+      Palaver.Content.Curriculum.French
+      Palaver.Content.Curriculum.Phrasebook
+      Palaver.Content.Curriculum.Stories.TheMitten
+      Palaver.Content.Curriculum.Stories.KukkoJaKana
+      Palaver.Content.Story
+      Palaver.Content.Example
+      Palaver.Content.Load
+      Palaver.Content.Report
+      Palaver.Content.Vocabulary
+      Palaver.Db.Migration
+      Palaver.Db.Connection
+      Palaver.Db.Session
+      Palaver.Db.Timestamp
+      Palaver.Exception
+      Palaver.Exercise.Attempt
+      Palaver.Exercise.Submission
+      Palaver.Exercise.Answer
+      Palaver.Exercise.Live
+      Palaver.Exercise.Match
+      Palaver.Exercise.Production
+      Palaver.Exercise.Story
+      Palaver.Exercise.Shuffle
+      Palaver.Exercise.Writing
+      Palaver.Learning.Rating
+      Palaver.Exercise.Task
+      Palaver.GF.BracketSpan
+      Palaver.GF.Grammar
+      Palaver.GF.Interlinear
+      Palaver.GF.Presentation
+      Palaver.GF.Resources
+      Palaver.GF.Input
+      Palaver.GF.Inventory
+      Palaver.GF.Types
+      Palaver.Interaction.Engine
+      Palaver.Interaction.Json
+      Palaver.Interaction.Material
+      Palaver.Interaction.Predication
+      Palaver.Interaction.Types
+      Palaver.Learning.Problem
+      Palaver.Learning.Plan
+      Palaver.Learning.Service
+      Palaver.Learning.Store
+      Palaver.Learning.Validation
+      Palaver.Learning.Task
+      Palaver.Learning.Types
+      Palaver.Language
+      Palaver.Script.Character
+      Palaver.Speech.Client
+      Palaver.Speech.Plan
+      Palaver.Speech.Export
+      Palaver.Speech.Service
+      Palaver.Types
+      Palaver.Json
+      Palaver.Types.Code
+      Palaver.Types.Slug
+      Palaver.Version.Activity
+      Palaver.Version.Hash
+      Palaver.Web.ErrorLog
+      Palaver.Web.Html.Interaction
+      Palaver.Web.Html.Layout
+      Palaver.Web.Html.Speech
+      Palaver.Web.Html.Story
+      Palaver.Web.Learning.App
+      Palaver.Web.Learning.View.Exercise
+      Palaver.Web.Learning.View.Material
+      Palaver.Web.Learning.View.Reference
+      Palaver.Copy
+      Palaver.Copy.Message
+      Palaver.Copy.English
+      Palaver.Copy.German
+      Palaver.Copy.Swedish
+      Palaver.Copy.Finnish
+      Palaver.Copy.Czech
+      Palaver.Copy.Mandarin
+      Palaver.Copy.French
+      Palaver.Web.Forms
+      Palaver.Web.InteractionAction
+      Palaver.Web.Routes
+      Palaver.Web.Static
+
+executable palaver
+  import: common-settings
+  hs-source-dirs: app
+  main-is: Main.hs
+  build-depends: palaver
+  ghc-options:
+      -threaded
+      -rtsopts
+      -with-rtsopts=-N
+
+executable palaver-content-check
+  import: common-settings
+  hs-source-dirs: app
+  main-is: PalaverContentCheck.hs
+  build-depends:
+      aeson
+    , bytestring
+    , containers
+    , lucid2
+    , palaver
+    , text
+
+executable palaver-speech-export
+  import: common-settings
+  hs-source-dirs: app
+  main-is: PalaverSpeechExport.hs
+  build-depends:
+      aeson
+    , bytestring
+    , containers
+    , directory
+    , filepath
+    , palaver
+    , text
+
+test-suite palaver-test
+  import: common-settings
+  type: exitcode-stdio-1.0
+  hs-source-dirs: test
+  main-is: Main.hs
+  other-modules:
+      AuthorTools
+      Communication
+      CommunicationStore
+      ConstructionCourses
+      ConstructionGrammar
+      ContentResources
+      TaskFixture
+      TestSupport
+      CopyTest
+      CourseGolden
+      FixtureFormat
+      Descriptions
+      Exception
+      FSRS
+      FinnishPoliteness
+      LearningGrammar
+      LearningStore
+      Migrations
+      LearningUX
+      Production
+      Stories
+      StudySpeech
+      WebGolden
+  build-depends:
+      aeson
+    , bytestring
+    , containers
+    , direct-sqlite
+    , directory
+    , http-types
+    , palaver
+    , process
+    , sqlite-simple
+    , tasty
+    , tasty-golden
+    , tasty-hunit
+    , text
+    , time
+    , transformers
+    , wai
+    , wai-extra
+    , warp
+  build-tool-depends:
+      palaver:palaver-content-check
+    , palaver:palaver-speech-export

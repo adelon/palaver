@@ -1,0 +1,7 @@
+a1-cs	["en","de","sv","fi","cmn-Hans","fr"]
+a1-de	["en","sv","cs","cmn-Hans","fr","fi"]
+a1-en	["de","sv","fi","cs","cmn-Hans","fr"]
+a1-fi	["en","de","sv","cs","cmn-Hans","fr"]
+a1-fr	["en","de","sv","fi","cs","cmn-Hans"]
+a1-sv	["en","de","cs","cmn-Hans","fr","fi"]
+mandarin-writing	["en","de","sv","fi","cs","fr"]

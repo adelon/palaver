@@ -1,0 +1,7 @@
+packages: .
+
+with-compiler: ghc-9.6.7
+
+-- alex-3.5.x requires an existing alex executable to build itself. The GF
+-- package only needs alex as a build tool, and 3.4.0.1 bootstraps cleanly.
+constraints: any.alex == 3.4.0.1

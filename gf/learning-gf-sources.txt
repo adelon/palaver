@@ -1,0 +1,9 @@
+gf/Learning/PalaverLexiconEng.gf
+gf/Learning/PalaverLexiconSwe.gf
+gf/Learning/PalaverLexiconGer.gf
+gf/Learning/PalaverLexiconCmnHans.gf
+gf/Learning/PalaverLexiconCmnPinyin.gf
+gf/Learning/PalaverLexiconFre.gf
+gf/Learning/PalaverLexiconFin.gf
+gf/Learning/PalaverLexiconCze.gf
+gf/Learning/PalaverLexiconSweGlossEng.gf

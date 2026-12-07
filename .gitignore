@@ -1,0 +1,14 @@
+*.gfo
+*.pgf
+/build
+/dist-newstyle
+*.sqlite3
+*.sqlite3-*
+/html
+/notes
+*.tar.gz
+.venv*
+__pycache__/
+/.cache/*-tts/
+*.wav
+*.opus
